@@ -21,12 +21,12 @@
   // Dapatkan di: console.firebase.google.com → Project Settings → Your apps
   // ═══════════════════════════════════════════════════════
   const firebaseConfig = {
-    apiKey: "MASUKKAN_API_KEY_ANDA",
-    authDomain: "MASUKKAN_AUTH_DOMAIN_ANDA",
-    projectId: "MASUKKAN_PROJECT_ID_ANDA",
-    storageBucket: "MASUKKAN_STORAGE_BUCKET_ANDA",
-    messagingSenderId: "MASUKKAN_MESSAGING_SENDER_ID_ANDA",
-    appId: "MASUKKAN_APP_ID_ANDA"
+    apiKey: "AIzaSyBKXHSQ2W1gl5Wr4ef8Dqd9oRku80fItv8",
+    authDomain: "undangan-pernikahan-5b69f.firebaseapp.com",
+    projectId: "undangan-pernikahan-5b69f",
+    storageBucket: "undangan-pernikahan-5b69f.firebasestorage.app",
+    messagingSenderId: "720918039245",
+    appId: "1:720918039245:web:e643d28a2f43ab9ad2f784",
   };
 
   let db = null;
@@ -508,12 +508,12 @@ audio{display:none}
 
     <p class="splash-bismillah sz">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
     <p class="splash-label sz">Undangan Pernikahan</p>
-    <h1 class="splash-h1 sz" id="splashNames">Nama Pria &amp; Nama Wanita</h1>
-    <p class="splash-sub sz" id="splashDateLine">Sabtu, 1 Januari 2025</p>
+    <h1 class="splash-h1 sz" id="splashNames">Ahril Arpandi, S.T. &amp; Wahyuny Sarah, S.P.,M.P.</h1>
+    <p class="splash-sub sz" id="splashDateLine">Sabtu, 16 Januari 2027</p>
 
     <!-- Guest name display -->
     <div class="sz" id="splashGuestDisplay" style="margin-bottom:1rem;min-height:2em;text-align:center">
-      <p class="splash-guest-to" id="splashGuestTo" style="display:none">Kepada Yth.</p>
+      <p class="splash-guest-to" id="splashGuestTo" style="display:none">Kepada Yth. Bapak/Ibu/Saudara/i</p>
       <p class="splash-guest-name-display" id="splashGuestNameShow"></p>
     </div>
 
@@ -535,12 +535,12 @@ audio{display:none}
   <div class="hero">
     <div class="hero-bg" id="heroBg"></div>
     <div class="hero-content">
-      <div class="hero-guest-line" id="heroGuestLine" style="display:none">Kepada Yth.</div>
+      <div class="hero-guest-line" id="heroGuestLine" style="display:none">Kepada Yth.Bapak/Ibu/Saudara/i</div>
       <div class="hero-guest-name" id="heroGuestName"></div>
       <p class="bismillah-hero">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
-      <p class="hero-eyebrow">Dengan rahmat Allah ﷻ, kami mengundang</p>
-      <div class="hero-names" id="heroNames">Nama Pria<span class="hero-amp">&amp;</span>Nama Wanita</div>
-      <div class="hero-date-pill"><span class="dp"></span><span id="heroDate">1 Januari 2025</span><span class="dp"></span></div>
+      <p class="hero-eyebrow">Dengan rahmat Allah SWT. ﷻ, kami mengundang</p>
+      <div class="hero-names" id="heroNames">Ahril Arpandi, S.T.<span class="hero-amp">&amp;</span>Wahyuny Sarah, S.P.,M.P.</div>
+      <div class="hero-date-pill"><span class="dp"></span><span id="heroDate">16 Januari 2027</span><span class="dp"></span></div>
     </div>
     <div class="hero-scroll-cue" onclick="goPage(2)">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -569,10 +569,10 @@ audio{display:none}
             <div class="couple-photo-placeholder" id="groomPhotoHint">👤</div>
             <div class="photo-edit-badge">📷 Ubah foto</div>
           </div>
-          <div class="couple-name" id="groomName">Nama Pria</div>
-          <div class="couple-role">Putra</div>
+          <div class="couple-name" id="groomName">Ahril Arpandi, S.T.</div>
+          <div class="couple-role">Mempelai Pria</div>
           <div class="couple-parents" id="groomParents">
-            Putra <strong>Bapak —</strong><br>& <strong>Ibu —</strong>
+            Putra <strong>Bapak Roslan —</strong><br>& <strong>Ibu Nurhidayah —</strong>
           </div>
         </div>
         <!-- AND -->
@@ -586,10 +586,10 @@ audio{display:none}
             <div class="couple-photo-placeholder" id="bridePhotoHint">👤</div>
             <div class="photo-edit-badge">📷 Ubah foto</div>
           </div>
-          <div class="couple-name" id="brideName">Nama Wanita</div>
-          <div class="couple-role">Putri</div>
+          <div class="couple-name" id="brideName">Wahyuny Sarah, S.P.,M.P.</div>
+          <div class="couple-role">Mempelai Wanita</div>
           <div class="couple-parents" id="brideParents">
-            Putri <strong>Bapak —</strong><br>& <strong>Ibu —</strong>
+            Putri <strong>Bapak Muh. Wais —</strong><br>& <strong>Ibu Hj. Nirmawati —</strong>
           </div>
         </div>
       </div>
@@ -612,15 +612,15 @@ audio{display:none}
           <div class="event-name" id="akadName">Akad Nikah</div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <span id="akadDate">Sabtu, 1 Januari 2025</span>
+            <span id="akadDate">Sabtu, 16 Januari 2027</span>
           </div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            <span id="akadTime">08.00 WIB - Selesai</span>
+            <span id="akadTime">10.00 WITA - Selesai</span>
           </div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span id="akadVenue">Nama Gedung, Jl. Contoh No. 1</span>
+            <span id="akadVenue">Gedung Gajah Mada, Jl. Gajah Mada, Karang Anyar Pantai, Tarakan Barat, Tarakan</span>
           </div>
           <div class="map-wrap" id="akadMapWrap" style="display:none"><iframe id="akadMap" title="Peta lokasi Akad" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
           <a class="map-btn" id="akadMapBtn" href="#" target="_blank" rel="noopener" style="display:none">📍 Buka di Google Maps</a>
@@ -633,15 +633,15 @@ audio{display:none}
           <div class="event-name" id="resepsiName">Resepsi Pernikahan</div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <span id="resepsiDate">Sabtu, 1 Januari 2025</span>
+            <span id="resepsiDate">Sabtu, 16 Januari 2027</span>
           </div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            <span id="resepsiTime">10.00 - 14.00 WIB</span>
+            <span id="resepsiTime">20.00 - 22.00 WITA</span>
           </div>
           <div class="event-detail">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span id="resepsiVenue">Nama Gedung, Jl. Contoh No. 1</span>
+            <span id="resepsiVenue">Gedung Gajah Mada, Jl. Gajah Mada, Karang Anyar Pantai, Tarakan Barat, Tarakan</span>
           </div>
           <div class="map-wrap" id="resepsiMapWrap" style="display:none"><iframe id="resepsiMap" title="Peta lokasi Resepsi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
           <a class="map-btn" id="resepsiMapBtn" href="#" target="_blank" rel="noopener" style="display:none">📍 Buka di Google Maps</a>
@@ -712,12 +712,12 @@ audio{display:none}
         <div class="amplop-card">
           <div class="amplop-header">
             <div class="amplop-arabic">بارك الله لكم وبارك عليكم</div>
-            <div class="amplop-title">Hadiah terbaik adalah doa yang tulus</div>
+            <div class="amplop-title">Kehadiran & doa andalah hadiah terbaik kami</div>
           </div>
           <div class="amplop-body" id="amplopBody">
             <!-- Diisi dari WD -->
           </div>
-          <p class="amplop-note">Bagi yang ingin memberikan tanda kasih, kami sangat berterima kasih atas segala kebaikan Anda 🤍</p>
+          <p class="amplop-note">Namun bagi yang ingin memberikan tanda kasih, kami sangat berterima kasih atas segala kebaikan Anda 🤍</p>
         </div>
       </div>
 
@@ -794,22 +794,22 @@ audio{display:none}
 // ═══════════════════════════════════════════════
 // 🔧 KONFIGURASI UNDANGAN — Edit di sini atau via panel Admin
 // ═══════════════════════════════════════════════
-const ADMIN_PASSWORD = "wedding2025"; // Ganti password admin Anda
+const ADMIN_PASSWORD = "1111"; // Ganti password admin Anda
 
 let WD = {
-  groomName: "Ahmad Farhan",
-  brideName: "Siti Rahmah",
-  groomParents: "Putra <strong>H. Abdullah</strong><br>& <strong>Hj. Fatimah</strong>",
-  brideParents: "Putri <strong>H. Rahman</strong><br>& <strong>Hj. Aminah</strong>",
-  akadDate: "Sabtu, 7 Juni 2025",
-  akadTime: "08.00 WIB - Selesai",
-  akadVenue: "Masjid Al-Ikhlas, Jl. Raya No. 10",
-  resepsiDate: "Sabtu, 7 Juni 2025",
-  resepsiTime: "10.00 - 14.00 WIB",
-  resepsiVenue: "Gedung Serbaguna, Jl. Raya No. 10",
-  weddingDate: "2025-06-07",
-  bank1Name: "BCA", bank1Num: "1234567890", bank1Holder: "Ahmad Farhan",
-  bank2Name: "BRI", bank2Num: "0987654321", bank2Holder: "Siti Rahmah",
+  groomName: "Ahril Arpandi, S.T.",
+  brideName: "Wahyuny Sarah, S.P.,M.P.",
+  groomParents: "Putra Bapak <strong>Roslan</strong><br>& Ibu <strong>Nurhidayah</strong>",
+  brideParents: "Putri Bapak <strong>Muh. Wais</strong><br>& Ibu <strong>Hj. Nirmawati</strong>",
+  akadDate: "Sabtu, 16 Januari 2027",
+  akadTime: "10.00 WITA - Selesai",
+  akadVenue: "Gedung Gajah Mada, Jl. Gajah Mada, Karang Anyar Pantai, Tarakan Barat, Tarakan",
+  resepsiDate: "Sabtu, 16 Januari 2027",
+  resepsiTime: "20.00 - 22.00 WITA",
+  resepsiVenue: "Gedung Gajah Mada, Jl. Gajah Mada, Karang Anyar Pantai, Tarakan Barat, Tarakan",
+  weddingDate: "2027-01-16",
+  bank1Name: "BCA", bank1Num: "1234567890", bank1Holder: "Wahyuny Sarah",
+  bank2Name: "Mandiri", bank2Num: "0987654321", bank2Holder: "Wahyuni Sarah",
   musicName: null,
   groomPhotoUrl: null,
   bridePhotoUrl: null,
